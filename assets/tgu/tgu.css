@@ -621,3 +621,9 @@ a.btn.btn-text-nanuk.btn-default:hover{background:#fff!important}
 @media (max-width:767px){.tgu-pkg-col.elementor-col-25{width:100%}}
 .tgu-pkg-col .pxl-pricing .pxl-item--price{font-size:40px;line-height:1.1}
 .tgu-pkg-col .pxl-pricing .pxl-item--price .time{white-space:normal}
+/* SEO local pages, Dec 2026 */
+.tgu-seo-results a.tgu-seo-res{display:block;text-decoration:none;color:inherit}
+.tgu-seo-res .tgu-seo-big{display:block;font-size:44px;line-height:1;font-weight:600;color:#0D0D0D;margin-bottom:8px}
+.tgu-seo-res p{margin:0 0 14px}
+.tgu-seo-res h3{margin:0 0 10px}
+@media (min-width:1025px){.tgu-om-local ol.tgu-om-steps:has(li:nth-child(6)){grid-template-columns:repeat(3,1fr)}}
