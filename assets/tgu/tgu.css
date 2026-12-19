@@ -611,3 +611,13 @@ a.btn.btn-text-nanuk.btn-default,a.btn.btn-text-nanuk.btn-default *{color:#0d0d0
 a.btn.btn-text-nanuk.btn-default:hover{background:#fff!important}
 .tgu-form button[type=submit],.tgu-form.light button[type=submit]{background:#F4732B!important;color:#0d0d0d!important;border-color:#F4732B!important;font-weight:700}
 .tgu-form button[type=submit]:hover{background:#fff!important}
+
+/* Dec 2026 fixes */
+@media (max-width:767px){body.home .elementor-element-a9274ec img{height:200px;object-fit:cover;object-position:62% 50%}}
+.tgu-hero-proof{margin-top:14px;font-size:15px;color:#5A6070}
+.tgu-hero-proof b{color:#0D0D0D;font-weight:600}
+@media (min-width:1025px){.tgu-pkg-col.elementor-col-25{width:25%}}
+@media (max-width:1024px) and (min-width:768px){.tgu-pkg-col.elementor-col-25{width:50%}}
+@media (max-width:767px){.tgu-pkg-col.elementor-col-25{width:100%}}
+.tgu-pkg-col .pxl-pricing .pxl-item--price{font-size:40px;line-height:1.1}
+.tgu-pkg-col .pxl-pricing .pxl-item--price .time{white-space:normal}
